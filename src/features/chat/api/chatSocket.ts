@@ -1,7 +1,7 @@
 import { Client } from "@stomp/stompjs";
 import type { IMessage, StompSubscription } from "@stomp/stompjs";
 
-const WS_URL = "ws://localhost:8081/ws";
+const WS_URL = import.meta.env.VITE_WS_URL || "ws://localhost:8081/ws";
 
 export class ChatSocket {
   private client: Client;
